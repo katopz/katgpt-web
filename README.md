@@ -105,3 +105,16 @@ crates/
 ```
 
 Run the core's native tests with `cargo test -p sudoku-core`.
+
+## Citation
+
+If you use katgpt-web in your work, cite it:
+
+```bibtex
+@misc{katgpt-web-2026,
+    author={RIIR AI},
+    title={{katgpt-web}},
+    year={2026},
+    howpublished={\url{https://github.com/katopz/katgpt-web}},
+}
+```
